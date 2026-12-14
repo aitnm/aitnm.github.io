@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Datasets | AITONOMY</title>
+  <meta name="description" content="Open datasets of the AITONOMY project: Nissan Leaf energy measurements and the Baross Bridge LiDAR survey.">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AITONOMY">
+  <meta property="og:title" content="AITONOMY datasets">
+  <meta property="og:description" content="Nissan Leaf energy measurements and the Baross Bridge LiDAR survey.">
+
+  <link rel="icon" href="../static/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/index.css">
+  <link rel="stylesheet" href="../static/css/pages.css">
+  <link rel="stylesheet" href="../static/css/fontawesome.all.min.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/site.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION (same on every page) -->
+  <nav class="navbar site-nav" role="navigation" aria-label="main navigation">
+    <div class="container is-max-desktop">
+      <div class="navbar-brand">
+        <a class="navbar-item brand" href="../">AITONOMY</a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="siteNav">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="siteNav" class="navbar-menu">
+        <div class="navbar-end">
+          <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link" href="../" aria-haspopup="true">Home</a>
+            <div class="navbar-dropdown">
+              <a class="navbar-item" href="../#overview"><span class="icon"><i class="fas fa-info-circle"></i></span>Project overview</a>
+              <a class="navbar-item" href="../#partners"><span class="icon"><i class="fas fa-handshake"></i></span>Partners</a>
+              <a class="navbar-item" href="../#further-information"><span class="icon"><i class="fas fa-link"></i></span>Further information</a>
+              <a class="navbar-item" href="../#news"><span class="icon"><i class="fas fa-newspaper"></i></span>News</a>
+              <a class="navbar-item" href="../#events"><span class="icon"><i class="fas fa-calendar-alt"></i></span>Events</a>
+            </div>
+          </div>
+          <a class="navbar-item" href="../publications/">Publications</a>
+          <a class="navbar-item is-active" href="./">Datasets</a>
+          <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link" href="https://github.com/aitnm" aria-haspopup="true">Resources</a>
+            <div class="navbar-dropdown is-right">
+              <a class="navbar-item" href="https://github.com/aitnm/campus_gyor_carla"><span class="icon"><i class="fas fa-road"></i></span>CARLA HD simulation</a>
+              <a class="navbar-item" href="https://github.com/aitnm/battery_model"><span class="icon"><i class="fas fa-car-battery"></i></span>Battery model</a>
+              <a class="navbar-item" href="https://github.com/aitnm/powertrain_model"><span class="icon"><i class="fas fa-cogs"></i></span>Powertrain model</a>
+              <a class="navbar-item" href="https://github.com/jkk-research/campus_gyor_gz"><span class="icon"><i class="fas fa-map"></i></span>Gazebo SD simulation</a>
+              <hr class="navbar-divider">
+              <a class="navbar-item" href="https://github.com/aitnm/tutorials"><span class="icon"><i class="fas fa-graduation-cap"></i></span>Tutorials</a>
+            </div>
+          </div>
+          <a class="navbar-item" href="https://github.com/aitnm" aria-label="AITONOMY on GitHub"><span class="icon"><i class="fab fa-github"></i></span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- HEADER -->
+    <section class="hero page-header">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h1 class="title is-2 publication-title">Datasets</h1>
+          <p class="is-size-5 publication-authors">
+            Open measurement data of the AITONOMY project, released together with the
+            <a href="../papers/energy_aware_framework/">energy-aware framework paper</a>.
+          </p>
+          <div class="publication-links mt-4">
+            <span class="link-block">
+              <a href="#nissan-leaf-energy" class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-car"></i></span><span>Nissan Leaf energy</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="#baross-bridge" class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-archway"></i></span><span>Baross Bridge survey</span>
+              </a>
+            </span>
+            <span class="link-block">
+              <a href="#campus" class="external-link button is-normal is-rounded is-dark">
+                <span class="icon"><i class="fas fa-university"></i></span><span>Campus survey</span>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NISSAN LEAF -->
+    <section class="section hero is-light section-anchor" id="nissan-leaf-energy">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Nissan Leaf energy dataset</h2>
+        <div class="content">
+          <!-- TODO: description -->
+          <p>
+            [Synchronised vehicle, energy and localisation measurements recorded with the instrumented Nissan Leaf
+            of Széchenyi István University in Győr. The recordings were used to identify and validate the battery
+            and powertrain models of the paper ...]
+          </p>
+
+          <div class="columns is-vcentered">
+            <div class="column is-6">
+              <figure class="vehicle-figure">
+                <img src="vehcile_leaf01.png" alt="The instrumented Nissan Leaf research vehicle of Széchenyi István University with roof-mounted sensors" loading="lazy">
+              </figure>
+            </div>
+            <div class="column is-6">
+              <div class="table-wrap">
+                <table class="table is-fullwidth is-narrow dataset-meta">
+                  <tbody>
+                    <tr><th>Vehicle</th><td>Nissan Leaf AZE0, 24&nbsp;kWh (<a href="#leaf-vehicle">specs</a>)</td></tr>
+                    <tr><th>Format</th><td>ROS&nbsp;2 bag, MCAP</td></tr>
+                    <tr><th>Size</th><td>[… GB, … km, … h]</td></tr>
+                    <tr><th>Location</th><td>Győr, Hungary</td></tr>
+                    <tr><th>Recorded</th><td>[dates]</td></tr>
+                    <tr><th>Documentation / ID</th><td>TODO: dataset ID and documentation link</td></tr>
+                    <tr><th>Download</th><td><a href="https://zenodo.org/communities/jkk-research/">Zenodo</a> <!-- TODO: replace with dataset DOI --></td></tr>
+                    <tr><th>License</th><td><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <h4>Topics</h4>
+          <div class="table-wrap">
+            <table class="table is-fullwidth is-striped topic-table">
+              <thead>
+                <tr><th>Topic</th><th>Type</th><th>Rate</th><th>Description</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>/nissan9/vehicle_speed_kmph</code></td><td><code>std_msgs/msg/Float64</code></td><td>100 Hz</td><td>Vehicle speed [km/h]</td></tr>
+                <tr><td><code>/nissan9/battery/soc</code></td><td><code>nissan_bridge_msgs/msg/Float64Stamped</code></td><td>20 Hz</td><td>Battery state of charge</td></tr>
+                <tr><td><code>/nissan9/battery/soh</code></td><td><code>nissan_bridge_msgs/msg/Float64Stamped</code></td><td>20 Hz</td><td>Battery state of health</td></tr>
+                <tr><td><code>/nissan9/battery/current</code></td><td><code>nissan_bridge_msgs/msg/Float64Stamped</code></td><td>100 Hz</td><td>HV battery current</td></tr>
+                <tr><td><code>/nissan9/battery/voltage</code></td><td><code>nissan_bridge_msgs/msg/Float64Stamped</code></td><td>100 Hz</td><td>HV battery voltage</td></tr>
+                <tr><td><code>/nissan9/gps/nova/fix</code></td><td><code>sensor_msgs/msg/NavSatFix</code></td><td>20 Hz</td><td>GNSS position (NovAtel)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 id="leaf-vehicle" class="section-anchor">Vehicle specifications</h4>
+          <p>
+            AZE0-generation Nissan Leaf (2013–2017, built in Sunderland, UK) with the 24&nbsp;kWh battery pack,
+            instrumented as a research vehicle by Széchenyi István University.
+          </p>
+
+          <details class="spec-block">
+            <summary>Battery <span class="spec-hint">24 kWh · 96S2P · 360 V</span></summary>
+            <div class="table-wrap">
+              <table class="table is-fullwidth is-narrow dataset-meta">
+                  <tbody>
+                    <tr><th>Chemistry</th><td>Li-ion</td></tr>
+                    <tr><th>Nominal capacity</th><td>24 kWh</td></tr>
+                    <tr><th>Usable capacity</th><td>~21–22 kWh</td></tr>
+                    <tr><th>Number of cells</th><td>192</td></tr>
+                    <tr><th>Module configuration</th><td>2S2P</td></tr>
+                    <tr><th>Pack configuration</th><td>96S2P</td></tr>
+                    <tr><th>Cell capacity</th><td>33.1 Ah</td></tr>
+                    <tr><th>Pack capacity</th><td>~66.2 Ah (2P × 33.1 Ah)</td></tr>
+                    <tr><th>Nominal pack voltage</th><td>360 V</td></tr>
+                  </tbody>
+                </table>
+            </div>
+            <p class="is-size-7">
+              The battery revision is most likely AZE0-1 (late 2013 onwards, longer-life cells, still 24&nbsp;kWh).
+              For modelling, the relevant information is the AZE0 24&nbsp;kWh, 96S2P pack.
+            </p>
+          </details>
+
+          <details class="spec-block">
+            <summary>Vehicle <span class="spec-hint">80 kW · 254 Nm · TODO: mass</span></summary>
+            <div class="table-wrap">
+              <table class="table is-fullwidth is-narrow dataset-meta">
+                  <tbody>
+                    <tr><th>Drive</th><td>Front-wheel drive, electric motor</td></tr>
+                    <tr><th>Max. power</th><td>80 kW (107 HP)</td></tr>
+                    <tr><th>Max. torque</th><td>254 Nm</td></tr>
+                    <tr><th>Transmission</th><td>Two-stage reduction gear</td></tr>
+                    <tr><th>Top speed</th><td>144 km/h</td></tr>
+                    <tr><th>0–100 km/h</th><td>11.5 s</td></tr>
+                    <tr><th>L / W / H</th><td>4445 / 1770 / 1550 mm</td></tr>
+                    <tr><th>Mass</th><td>TODO: re-measure after rebuild<!-- previous: 1945 kg --></td></tr>
+                    <tr><th>Wheelbase</th><td>2700 mm</td></tr>
+                    <tr><th>Track (front / rear)</th><td>1540 / 1535 mm</td></tr>
+                    <tr><th>Weight distribution (F / R)</th><td>TODO: re-measure after rebuild<!-- previous: 57 / 43 % --></td></tr>
+                    <tr><th>Tyres</th><td>205/55 R16</td></tr>
+                    <tr><th>Suspension (F / R)</th><td>MacPherson / torsion beam</td></tr>
+                    <tr><th>Brakes</th><td>Disc brakes, ABS</td></tr>
+                    <tr><th>Power steering</th><td>Electric (EPS)</td></tr>
+                  </tbody>
+                </table>
+            </div>
+          </details>
+
+          <details class="spec-block">
+            <summary>Measured parameters <span class="spec-hint">centre of gravity (TODO), track</span></summary>
+            <div class="table-wrap">
+              <table class="table is-fullwidth is-narrow dataset-meta">
+                  <tbody>
+                    <tr><th>CoG from front axle</th><td>TODO: re-measure after rebuild<!-- previous: 1161.5 mm --></td></tr>
+                    <tr><th>CoG from rear axle</th><td>TODO: re-measure after rebuild<!-- previous: 1538.5 mm --></td></tr>
+                    <tr><th>CoG height (curb mass)</th><td>TODO: re-measure after rebuild<!-- previous: 433.2 mm --></td></tr>
+                    <tr><th>CoG height (2 × 80&nbsp;kg in front seats)</th><td>TODO: re-measure after rebuild<!-- previous: 438.5 mm --></td></tr>
+                    <tr><th>Front track</th><td>1537.5 mm</td></tr>
+                  </tbody>
+                </table>
+            </div>
+            <p class="is-size-7">Measured in-house by JKK and the SZE vehicle diagnostics lab.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAROSS BRIDGE -->
+    <section class="section section-anchor" id="baross-bridge">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Baross Bridge survey</h2>
+        <div class="content">
+          <!-- TODO: description, figure -->
+          <p>
+            [LiDAR survey of the Baross Bridge area in Győr, used to build the high-definition CARLA digital twin
+            for sim-to-real validation ...]
+          </p>
+          <figure class="dataset-figure">
+            <img src="fig_baross_hid_rgb_intensity02.png" alt="LiDAR point cloud of the Baross Bridge area in Győr: intensity-coloured (left) and RGB-coloured (right)" loading="lazy">
+          </figure>
+
+          <div class="table-wrap mt-4">
+            <table class="table is-fullwidth dataset-meta">
+              <tbody>
+                <tr><th>Sensor</th><td>Ouster and Luminar LiDAR</td></tr>
+                <tr><th>Format</th><td>Point cloud map (PCD), Lanelet2 HD map (OSM)</td></tr>
+                <tr><th>Size</th><td>[…]</td></tr>
+                <tr><th>Documentation / ID</th><td>TODO: dataset ID and documentation link</td></tr>
+                <tr><th>Download</th><td><a href="https://zenodo.org/communities/jkk-research/">Zenodo – jkk-research community</a> <!-- TODO: replace with dataset DOI --></td></tr>
+                <tr><th>License</th><td><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAMPUS -->
+    <section class="section hero is-light section-anchor" id="campus">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Campus survey</h2>
+        <div class="content">
+          <p>
+            LiDAR point cloud map and Lanelet2 HD map of the Széchenyi István University campus in Győr, Hungary,
+            published as <a href="https://jkk-research.github.io/latest/dataset/jkk_dataset_04/">jkk_dataset_04</a>.
+            The dense point cloud was built from Ouster and Luminar LiDAR scans recorded with a ROS&nbsp;2 / MCAP-based
+            mobile mapping platform. The Lanelet2 map is aligned to the georeferenced point cloud.
+            The survey is the basis of the high-definition CARLA digital twin of the campus
+            (<a href="https://github.com/aitnm/campus_gyor_carla">aitnm/campus_gyor_carla</a>).
+          </p>
+
+          <div class="table-wrap mt-4">
+            <table class="table is-fullwidth dataset-meta">
+              <tbody>
+                <tr><th>Sensor</th><td>Ouster and Luminar LiDAR</td></tr>
+                <tr><th>Format</th><td>Point cloud map (PCD), Lanelet2 HD map (OSM)</td></tr>
+                <tr><th>Size</th><td>2 files, 310.5 MB</td></tr>
+                <tr><th>Recorded</th><td>2026-07-20</td></tr>
+                <tr><th>Documentation / ID</th><td><a href="https://jkk-research.github.io/latest/dataset/jkk_dataset_04/">jkk_dataset_04</a></td></tr>
+                <tr><th>Download</th><td><a href="https://doi.org/10.5281/zenodo.21871328">doi:10.5281/zenodo.21871328</a></td></tr>
+                <tr><th>License</th><td><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITE -->
+    <section class="section section-anchor" id="cite">
+      <div class="container is-max-desktop content has-text-centered">
+        <h2 class="title is-3">How to cite</h2>
+        <p>
+          If you use these datasets, please cite the
+          <a href="../papers/energy_aware_framework/#BibTeX">accompanying paper</a>
+          and the dataset DOI.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="content has-text-centered">
+        <p>
+          © <span id="year"></span> AITONOMY · <a href="../">aitnm.github.io</a>
+          <br>
+          <span class="is-size-7">Supported by the National Research, Development and Innovation Fund of Hungary (NRDI Fund) · HU-RIZONT International Research Excellence Cooperation Programme · Grant No. <b>2025-1.2.1-HU-RIZONT-2025-00129</b></span>
+        </p>
+        <p>
+          <a href="https://nkfih.gov.hu/english/international-cooperation/hurizon-programme"><img src="../static/images/hurizon_logo01.svg" alt="Hurizon logo" class="logo_hurizon" /></a>
+          <a href="https://nkfih.gov.hu/english/international-cooperation/hurizon-programme"><img src="../static/images/nkfia_logo01.svg" alt="NKFIA logo" class="logo_nkfia" /></a>
+        </p>
+        <p class="is-size-7" style="opacity:0.8;">
+          Built on the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> (adopted from <a href="https://nerfies.github.io" target="_blank">Nerfies</a>).
+          Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

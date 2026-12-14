@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Publications | AITONOMY</title>
+  <meta name="description" content="Publications of the AITONOMY project.">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AITONOMY">
+  <meta property="og:title" content="AITONOMY publications">
+  <meta property="og:description" content="Publications of the AITONOMY project.">
+
+  <link rel="icon" href="../static/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/index.css">
+  <link rel="stylesheet" href="../static/css/pages.css">
+  <link rel="stylesheet" href="../static/css/fontawesome.all.min.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/site.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION (same on every page) -->
+  <nav class="navbar site-nav" role="navigation" aria-label="main navigation">
+    <div class="container is-max-desktop">
+      <div class="navbar-brand">
+        <a class="navbar-item brand" href="../">AITONOMY</a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="siteNav">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="siteNav" class="navbar-menu">
+        <div class="navbar-end">
+          <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link" href="../" aria-haspopup="true">Home</a>
+            <div class="navbar-dropdown">
+              <a class="navbar-item" href="../#overview"><span class="icon"><i class="fas fa-info-circle"></i></span>Project overview</a>
+              <a class="navbar-item" href="../#partners"><span class="icon"><i class="fas fa-handshake"></i></span>Partners</a>
+              <a class="navbar-item" href="../#further-information"><span class="icon"><i class="fas fa-link"></i></span>Further information</a>
+              <a class="navbar-item" href="../#news"><span class="icon"><i class="fas fa-newspaper"></i></span>News</a>
+              <a class="navbar-item" href="../#events"><span class="icon"><i class="fas fa-calendar-alt"></i></span>Events</a>
+            </div>
+          </div>
+          <a class="navbar-item is-active" href="./">Publications</a>
+          <a class="navbar-item" href="../datasets/">Datasets</a>
+          <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link" href="https://github.com/aitnm" aria-haspopup="true">Resources</a>
+            <div class="navbar-dropdown is-right">
+              <a class="navbar-item" href="https://github.com/aitnm/campus_gyor_carla"><span class="icon"><i class="fas fa-road"></i></span>CARLA HD simulation</a>
+              <a class="navbar-item" href="https://github.com/aitnm/battery_model"><span class="icon"><i class="fas fa-car-battery"></i></span>Battery model</a>
+              <a class="navbar-item" href="https://github.com/aitnm/powertrain_model"><span class="icon"><i class="fas fa-cogs"></i></span>Powertrain model</a>
+              <a class="navbar-item" href="https://github.com/jkk-research/campus_gyor_gz"><span class="icon"><i class="fas fa-map"></i></span>Gazebo SD simulation</a>
+              <hr class="navbar-divider">
+              <a class="navbar-item" href="https://github.com/aitnm/tutorials"><span class="icon"><i class="fas fa-graduation-cap"></i></span>Tutorials</a>
+            </div>
+          </div>
+          <a class="navbar-item" href="https://github.com/aitnm" aria-label="AITONOMY on GitHub"><span class="icon"><i class="fab fa-github"></i></span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- HEADER -->
+    <section class="hero page-header">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h1 class="title is-2 publication-title">Publications</h1>
+          <p class="is-size-5 publication-authors">
+            Papers of the AITONOMY project, with their project pages, code and datasets.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIST -->
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="content">
+          <ul class="pub-list">
+            <li>
+              <!-- TODO: final title, authors and venue -->
+              <span class="pub-title">[Energy-aware autonomous mobility framework – TODO: title]</span>
+              <span class="tag is-warning is-light status-tag">in preparation</span><br>
+              <span>[Authors]</span> · <em>[Venue], 2026</em><br>
+              <span class="pub-links">
+                <a href="../papers/energy_aware_framework/"><span class="icon"><i class="fas fa-globe"></i></span>Project page</a>
+                <a href="../datasets/#nissan-leaf-energy"><span class="icon"><i class="fas fa-database"></i></span>Dataset</a>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="content has-text-centered">
+        <p>
+          © <span id="year"></span> AITONOMY · <a href="../">aitnm.github.io</a>
+          <br>
+          <span class="is-size-7">Supported by the National Research, Development and Innovation Fund of Hungary (NRDI Fund) · HU-RIZONT International Research Excellence Cooperation Programme · Grant No. <b>2025-1.2.1-HU-RIZONT-2025-00129</b></span>
+        </p>
+        <p>
+          <a href="https://nkfih.gov.hu/english/international-cooperation/hurizon-programme"><img src="../static/images/hurizon_logo01.svg" alt="Hurizon logo" class="logo_hurizon" /></a>
+          <a href="https://nkfih.gov.hu/english/international-cooperation/hurizon-programme"><img src="../static/images/nkfia_logo01.svg" alt="NKFIA logo" class="logo_nkfia" /></a>
+        </p>
+        <p class="is-size-7" style="opacity:0.8;">
+          Built on the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> (adopted from <a href="https://nerfies.github.io" target="_blank">Nerfies</a>).
+          Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

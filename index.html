@@ -17,17 +17,22 @@
   <meta property="og:title" content="AITONOMY">
   <meta property="og:description" content="AI-driven traffic optimization and intelligent battery management for interaction-aware autonomous mobility systems.">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/css/pages.css">
+  <link rel="icon" href="static/images/favicon.ico">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css">
   <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="static/css/fontawesome.all.min.css"></noscript>
 
   <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/site.js"></script>
 
   <!-- tiny extra styling for nicer partner table spacing -->
   <style>
-    .section-anchor { scroll-margin-top: 16px; }
     .image-popup { text-decoration: none; }
     .image-popup img { transition: transform 0.2s, filter 0.2s; }
     .image-popup img:hover { transform: scale(1.05); filter: brightness(1.1); }
@@ -37,6 +42,46 @@
 </head>
 
 <body>
+
+  <!-- NAVIGATION (same on every page) -->
+  <nav class="navbar site-nav" role="navigation" aria-label="main navigation">
+    <div class="container is-max-desktop">
+      <div class="navbar-brand">
+        <a class="navbar-item brand" href="./">AITONOMY</a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="siteNav">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="siteNav" class="navbar-menu">
+        <div class="navbar-end">
+          <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link is-active" href="./" aria-haspopup="true">Home</a>
+            <div class="navbar-dropdown">
+              <a class="navbar-item" href="./#overview"><span class="icon"><i class="fas fa-info-circle"></i></span>Project overview</a>
+              <a class="navbar-item" href="./#partners"><span class="icon"><i class="fas fa-handshake"></i></span>Partners</a>
+              <a class="navbar-item" href="./#further-information"><span class="icon"><i class="fas fa-link"></i></span>Further information</a>
+              <a class="navbar-item" href="./#news"><span class="icon"><i class="fas fa-newspaper"></i></span>News</a>
+              <a class="navbar-item" href="./#events"><span class="icon"><i class="fas fa-calendar-alt"></i></span>Events</a>
+            </div>
+          </div>
+          <a class="navbar-item" href="publications/">Publications</a>
+          <a class="navbar-item" href="datasets/">Datasets</a>
+          <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link" href="https://github.com/aitnm" aria-haspopup="true">Resources</a>
+            <div class="navbar-dropdown is-right">
+              <a class="navbar-item" href="https://github.com/aitnm/campus_gyor_carla"><span class="icon"><i class="fas fa-road"></i></span>CARLA HD simulation</a>
+              <a class="navbar-item" href="https://github.com/aitnm/battery_model"><span class="icon"><i class="fas fa-car-battery"></i></span>Battery model</a>
+              <a class="navbar-item" href="https://github.com/aitnm/powertrain_model"><span class="icon"><i class="fas fa-cogs"></i></span>Powertrain model</a>
+              <a class="navbar-item" href="https://github.com/jkk-research/campus_gyor_gz"><span class="icon"><i class="fas fa-map"></i></span>Gazebo SD simulation</a>
+              <hr class="navbar-divider">
+              <a class="navbar-item" href="https://github.com/aitnm/tutorials"><span class="icon"><i class="fas fa-graduation-cap"></i></span>Tutorials</a>
+            </div>
+          </div>
+          <a class="navbar-item" href="https://github.com/aitnm" aria-label="AITONOMY on GitHub"><span class="icon"><i class="fab fa-github"></i></span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
 
   <main id="main-content">
 
@@ -60,43 +105,6 @@
 
               </div>
 
-              <div class="column has-text-centered">
-                <div class="publication-links">
-
-                  <span class="link-block">
-                    <a href="#partners"
-                       class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon"><i class="fas fa-handshake"></i></span>
-                      <span>Partners</span>
-                    </a>
-                  </span>
-
-                  <span class="link-block">
-                    <a href="#overview"
-                       class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon"><i class="fas fa-bullseye"></i></span>
-                      <span>Overview</span>
-                    </a>
-                  </span>
-
-                  <span class="link-block">
-                    <a href="#BibTeX"
-                       class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon"><i class="fas fa-list-check"></i></span>
-                      <span>Objectives</span>
-                    </a>
-                  </span>
-
-                  <span class="link-block">
-                    <a href="https://github.com/aitnm"
-                       class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon"><i class="fab fa-github"></i></span>
-                      <span>Repositories</span>
-                    </a>
-                  </span>
-
-                </div>
-              </div>
 
             </div>
           </div>
@@ -271,27 +279,6 @@
   </div>
 
   <!-- FOOTER (keeps template attribution, but cleaner) -->
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code"><code>@article{TODOYourPaperKey2026,
-  title={TODO Your Paper Title Here},
-  author={TODO First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2026},
-  url={https://aitnm.github.io}
-}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
 
   <footer class="footer">
     <div class="container">
@@ -322,48 +309,6 @@
     </div>
 
     <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-
-      function copyBibTeX() {
-        const bibtexElement = document.getElementById('bibtex-code');
-        const button = document.querySelector('.copy-bibtex-btn');
-        const copyText = button ? button.querySelector('.copy-text') : null;
-
-        if (!bibtexElement || !button || !copyText) return;
-
-        const textToCopy = bibtexElement.textContent.trim();
-
-        const showCopiedState = function() {
-          button.classList.add('copied');
-          copyText.textContent = 'Cop';
-          setTimeout(function() {
-            button.classList.remove('copied');
-            copyText.textContent = 'Copy';
-          }, 2000);
-        };
-
-        const fallbackCopy = function() {
-          const textArea = document.createElement('textarea');
-          textArea.value = textToCopy;
-          textArea.style.position = 'fixed';
-          textArea.style.left = '-9999px';
-          document.body.appendChild(textArea);
-          textArea.select();
-          document.execCommand('copy');
-          document.body.removeChild(textArea);
-          showCopiedState();
-        };
-
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(textToCopy)
-            .then(showCopiedState)
-            .catch(fallbackCopy);
-          return;
-        }
-
-        fallbackCopy();
-      }
-
       function openImageModal(imageSrc, altText) {
         const modal = document.getElementById('imageModal');
         const modalImage = document.getElementById('modalImage');
